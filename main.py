@@ -14,7 +14,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ContextTypes
 
 # ---------- CONFIG ----------
-BOT_TOKEN = "9229042745:AAGmtcpGn8Gx5EGRN_DHMpNFPJJ3cTBkSo8"
+BOT_TOKEN = "9287617641:AAFQ0-AvgUXaSvc87lOhutmM3tEVg8xHEDU"
 ADMIN_ID = 6762302256
 
 REQUIRED_CHANNELS = [-1003752848300, -1003949519840, -1003972140882]
