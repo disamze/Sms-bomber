@@ -17,7 +17,7 @@ from telegram.ext import Application, CommandHandler, CallbackQueryHandler, Mess
 BOT_TOKEN = "9229042745:AAGmtcpGn8Gx5EGRN_DHMpNFPJJ3cTBkSo8"
 ADMIN_ID = 6762302256
 
-REQUIRED_CHANNELS = [-1003752848300, -1004306944742, -1003972140882]
+REQUIRED_CHANNELS = [-1003752848300, -1003949519840, -1003972140882]
 CHANNEL_LINKS = ["https://t.me/ishowbookss", "https://t.me/ishowchat", "https://t.me/ISHOWGIVEAWAY"]
 
 
@@ -129,7 +129,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
             ]
         }
         await send_colored_message(context, user_id,
-            f"⚠️ *Access Denied!*\n\nHey {user.first_name}, you must join ALL our channels before using this bot.\n\n📌 *Channels to join:*\n• WhatsApp Channel\n• @DarkTechZone2\n• @DatkTechZone\n• @dtzotopanel\n\n👇 Click the buttons below to join, then press *'I've Joined All Channels'*.",
+            f"⚠️ *Access Denied!*\n\nHey {user.first_name}, you must join ALL our channels before using this bot.\n\n📌 *Channels to join:*\n• WhatsApp Channel\n• @ISHOWGIVEAWAY \n• @ishowbookss\n\n👇 Click the buttons below to join, then press *'I've Joined All Channels'*.",
             keyboard, parse_mode='Markdown')
         return
 
