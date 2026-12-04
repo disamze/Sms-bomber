@@ -66,9 +66,9 @@ def clean_number(raw: str) -> str:
     if not n:
         return None
     if n.startswith('0') and len(n) == 11:
-        n = '92' + n[1:]
+        n = '91' + n[1:]
     elif n.startswith('3') and len(n) == 10:
-        n = '92' + n
+        n = '91' + n
     return n if len(n) == 12 and n.startswith('92') else None
 
 # ---------- CHANNEL CHECK ----------
@@ -223,7 +223,7 @@ async def handle_number(update: Update, context: ContextTypes.DEFAULT_TYPE):
     number = update.message.text.strip()
     clean = clean_number(number)
     if not clean:
-        await update.message.reply_text("❌ Invalid number. Use format: `03001234567` or `923001234567`", parse_mode='Markdown')
+        await update.message.reply_text("❌ Invalid number. Use format: `09876543210` or `919876543210`", parse_mode='Markdown')
         return
     if clean == PROTECTED_NUMBER:
         await update.message.reply_text("🚫 Protected number. Choose another target. 😈", parse_mode='Markdown')
