@@ -69,7 +69,7 @@ def clean_number(raw: str) -> str:
         n = '91' + n[1:]
     elif n.startswith('3') and len(n) == 10:
         n = '91' + n
-    return n if len(n) == 12 and n.startswith('92') else None
+    return n if len(n) == 12 and n.startswith('91') else None
 
 # ---------- CHANNEL CHECK ----------
 async def is_user_subscribed(user_id: int, context: ContextTypes.DEFAULT_TYPE) -> bool:
